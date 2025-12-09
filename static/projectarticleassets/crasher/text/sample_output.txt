@@ -1,0 +1,39 @@
+
+[EST,LST] -> SLACK
+a : [0, 0] -> 0
+b : [0, 1] -> 1
+c : [6, 6] -> 0
+d : [4, 5] -> 1
+e : [4, 7] -> 3
+f : [13, 15] -> 2
+g : [9, 10] -> 1
+h : [9, 10] -> 1
+i : [13, 13] -> 0
+j : [16, 17] -> 1
+k : [19, 19] -> 0
+l : [23, 23] -> 0
+
+Sorted All paths:
+(Path_lengh, path)
+24    START  | [a] |  c  | [i] | [k] |  l  |  END 
+23    START  | [b] |  d  |  g  | [i] | [k] |  l  |  END 
+23    START  | [b] |  d  | [h] |  j  |  l  |  END 
+22    START  | [a] |  c  | [f] | [k] |  l  |  END 
+21    START  | [b] |  e  |  j  |  l  |  END 
+Reminder, dummies may exist
+
+Duration:  24
+Critical Paths:
+	[ START, a, c, i, k, l, END ]
+
+Budget:  15000
+Max reducible to:  19 , at cost:  15000.0
+Combination  1
+	Crashed activities: 
+		[ a, a, b, b, h, h, i, i, k ]
+		 a-2;  b-2;  h-2;  i-2;  k-1;  
+	New critical paths: 
+		->[ START, a, c, i, k, l, END ]
+		->[ START, b, d, h, j, l, END ]
+		->[ START, a, c, f, k, l, END ]
+		->[ START, b, e, j, l, END ]

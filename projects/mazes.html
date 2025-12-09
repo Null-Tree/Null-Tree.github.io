@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+        
+
+        <!-- <link href="https://null-tree.github.io/static/sys/emled.css" rel="stylesheet"> -->
+        
+
+         <title>
+    Maze program
+</title>
+
+
+         
+<meta name="keywords" content="Null-Tree, Personal, Project, Python, Maze">
+<meta name="description" content="Maze">
+<meta name="author" content="Null-Tree">
+
+
+<!-- <meta property="og:url"                content="https://null-tree.github.io/" />  idk -->
+
+<meta property="og:type"               content="article" />
+<!-- profile, article, website -->
+
+<meta property="og:title"              content="Maze generation and exploration" />
+<meta property="og:description"        content="As above" />
+<meta property="og:image"              content="/static/projectarticleassets/mazes/small_maze_solved.png" />
+
+         <meta charset="utf-8">
+         <meta name="viewport" content="initial-scale=1, width=device-width">
+        
+        <!-- scale to mobile-->
+
+
+        <!--get bootstrap-->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+        <!-- src="static/catcontrol.js" -->
+
+
+
+        <link rel="icon" href="/static/catico.jpg">
+
+        
+  <link href="/static/sys/emled.css" rel="stylesheet">
+  <script src="/static/sys/catsys.js"></script>
+
+
+  <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script>hljs.highlightAll();</script>
+
+
+        
+
+
+    </head>
+
+    <body>
+
+        <nav class=" bgr1 navbar navbar-expand-md border border-dark">
+            <div class="container-fluid">
+                <div class = "navbar-brand"><a href="/"><img src="/static/catico.jpg" alt="Catito" width="50" height="50" /></a></div>
+
+
+
+
+                <button aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#navbar" data-bs-toggle="collapse" type="button">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbar">
+                        <ul class="r3 navbar-nav me-auto mt-2">
+                            <li class="r3 nav-item "><a class=" nav-link" href="/">Home</a></li>
+                            <li class="nav-item"><a class=" nav-link" href="/aboutme">About Me</a></li>
+                            <!-- <li class="nav-item"><a class=" nav-link" href="/blog">Blog</a></li>
+                            <li class="nav-item"><a class=" nav-link" href="/collage">Collage</a></li> -->
+
+                            <li class="nav-item"><a class=" nav-link" href="/contact">Socials</a></li>
+                            <li class="nav-item"><a class=" nav-link" href="/vce">VCE</a></li>
+
+
+
+                            <li class="nav-item dropdown">
+                                <a class=" nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Projects
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class=" dropdown-item" href="/projects">Project List</a></li>
+                                    <li><hr class=" dropdown-divider"></li>
+
+                                    <!-- <li><a class=" dropdown-item" href="#">others</a></li> -->
+                                </ul>
+                            </li>
+
+                        </ul>
+                        <ul class="navbar-nav ms-auto mt-2">
+                            <li class="nav-item"><a class="nav-link" href="/">side</a></li>
+                        </ul>
+
+                </div>
+            </div>
+        </nav>
+
+
+        <div id = "main">
+            <main id="bg"> <!--  class="bgr4 textwrap container py-5 text-center"-->
+                
+
+<div class = "textwrap container py-5 wlimited">
+    <div class = "bold bgr1 cr3 m-3 article border border-dark">
+        <h1>Maze Generation and Exploration</h1>
+    </div>
+
+    <div class = "bgr1 cr3 m-3 article border border-dark">
+        <h3>Description.</h3>
+        Python program that makes and explores mazes.<br><br>
+        Uses DFS to create a perfect maze.<br> 
+        A perfect maze is a maze where the pathways within the maze form a <a href="https://melatonin.is-a.dev/algo25/Unit-3/Graph-theory/Graph-types/Tree/Tree">tree</a>,
+        such that there will always be only 1 possible path between any two cells in the maze. <br>
+        Thus only one solution path can exist for all mazes this program generates.
+        <br>
+
+        The program then seperately runs <a href="https://melatonin.is-a.dev/algo25/Unit-3/Algorithm-Implementations/Graph-related-algorithms/Traversal/Breadth-first-search">BFS</a>, 
+                    <a href="https://melatonin.is-a.dev/algo25/Unit-4/Algorithms/A(star)-Search-Algorithm">A*</a>, 
+                    and 
+                    Double A* 
+        algorithms to explore the maze.<br>
+        <br>
+        Includes options to control:<br>
+        <ul>
+            <li>Size of Maze</li>
+            <li>Shape of maze</li>
+            <li>Position of start and end of maze</li>
+            <li>Resolution of maze graphic</li>
+            <li>Refresh rate of maze render</li>
+            <li>Whever to animate and/or render cell exploration, final path, wall rendering etc</li>
+        </ul>
+        <br>
+        Rendered mazes can be saved as an image any step of the process (need to be using Graphic_IMG for graphic class)<br>
+        It can handle very large mazes (see the 1000x1000 maze in examples), but it is advised to turn off render_window to disable windowed animation and export as image.
+
+    </div>
+
+    <div class = "bgr1 cr3 m-3 article border border-dark">
+        <h3>Program Files.</h3>
+        <a href="https://github.com/Null-Tree/Mazes-and-Maze-Exploration">Github Repositry</a>
+    </div>
+
+
+    <div class = "bgr1 cr3 m-3 article border border-dark">
+        <h3>Examples</h3>
+        
+        <figure class='image-right' style="max-width:90%;max-height:90%; margin:auto; display:block; padding:10px;">
+            
+            <img style="max-width:100%;max-height:100%;" alt="large unsolved maze" src="/static/projectarticleassets/mazes/large_unsolved.png">
+            <figcaption><i>Generated 200 by 80 maze</i></figcaption>
+        </figure>
+        
+        <figure class='image-right' style="max-width:90%;max-height:90%; margin:auto; display:block; padding:10px;">
+            
+            <img style="max-width:100%;max-height:100%;" alt="large solved maze" src="/static/projectarticleassets/mazes/large_solved.png">
+            <figcaption><i>Use of A* on aforementioned maze</i></figcaption>
+        </figure>
+
+        <figure class='image-right' style="max-width:90%;max-height:90%; margin:auto; display:block; padding:10px;">
+            
+            <img style="max-width:100%;max-height:100%;" alt="vry large maze" src="/static/projectarticleassets/mazes/vbig_solved.png">
+            <figcaption><i>Very large maze (1000x1000), solved with A*</i></figcaption>
+        </figure>
+
+        <figure class='image-right' style="max-width:90%;max-height:90%; margin:auto; display:block; padding:10px;">
+            
+            <img style="max-width:100%;max-height:100%;" alt="circle solved maze" src="/static/projectarticleassets/mazes/circle_solved.png">
+            <figcaption><i>A circular maze generated, then solved with double A*</i></figcaption>
+        </figure>
+
+
+    </div>
+</div>
+
+
+
+
+                    
+
+            </main>
+        </div>
+
+        <!-- border border-light -->
+        <div id = "cat" class="character unclickable-element" style="position:fixed; bottom:-30px;" draggable="false">
+
+            <img class = "characterSS runR pixelart unclickable-element" src = "/static/greysprite.png" alt = "catsprite" draggable="false">
+            <!--config-->
+
+        </div>
+
+        <footer>
+            Use A/D or arrow keys to move cat. Or touchscreen.
+        </footer>
+
+        
+    </body>
+
+
+</html>

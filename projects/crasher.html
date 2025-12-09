@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+        
+
+        <!-- <link href="https://null-tree.github.io/static/sys/emled.css" rel="stylesheet"> -->
+        
+
+         <title>
+    Crasher
+</title>
+
+
+         
+<meta name="keywords" content="Null-Tree, Personal, Project, Python, GeneralMath, Crashing">
+<meta name="description" content="Crasher">
+<meta name="author" content="Null-Tree">
+
+
+<!-- <meta property="og:url"                content="https://null-tree.github.io/" />  idk -->
+
+<meta property="og:type"               content="article" />
+<!-- profile, article, website -->
+
+<meta property="og:title"              content="Crasher" />
+<meta property="og:description"        content="As above" />
+<meta property="og:image"              content="/static/projectarticleassets/crasher/actgraph.png" />
+
+         <meta charset="utf-8">
+         <meta name="viewport" content="initial-scale=1, width=device-width">
+        
+        <!-- scale to mobile-->
+
+
+        <!--get bootstrap-->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+        <!-- src="static/catcontrol.js" -->
+
+
+
+        <link rel="icon" href="/static/catico.jpg">
+
+        
+  <link href="/static/sys/emled.css" rel="stylesheet">
+  <script src="/static/sys/catsys.js"></script>
+
+
+  <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script>hljs.highlightAll();</script>
+
+
+        
+
+
+    </head>
+
+    <body>
+
+        <nav class=" bgr1 navbar navbar-expand-md border border-dark">
+            <div class="container-fluid">
+                <div class = "navbar-brand"><a href="/"><img src="/static/catico.jpg" alt="Catito" width="50" height="50" /></a></div>
+
+
+
+
+                <button aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#navbar" data-bs-toggle="collapse" type="button">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbar">
+                        <ul class="r3 navbar-nav me-auto mt-2">
+                            <li class="r3 nav-item "><a class=" nav-link" href="/">Home</a></li>
+                            <li class="nav-item"><a class=" nav-link" href="/aboutme">About Me</a></li>
+                            <!-- <li class="nav-item"><a class=" nav-link" href="/blog">Blog</a></li>
+                            <li class="nav-item"><a class=" nav-link" href="/collage">Collage</a></li> -->
+
+                            <li class="nav-item"><a class=" nav-link" href="/contact">Socials</a></li>
+                            <li class="nav-item"><a class=" nav-link" href="/vce">VCE</a></li>
+
+
+
+                            <li class="nav-item dropdown">
+                                <a class=" nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Projects
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class=" dropdown-item" href="/projects">Project List</a></li>
+                                    <li><hr class=" dropdown-divider"></li>
+
+                                    <!-- <li><a class=" dropdown-item" href="#">others</a></li> -->
+                                </ul>
+                            </li>
+
+                        </ul>
+                        <ul class="navbar-nav ms-auto mt-2">
+                            <li class="nav-item"><a class="nav-link" href="/">side</a></li>
+                        </ul>
+
+                </div>
+            </div>
+        </nav>
+
+
+        <div id = "main">
+            <main id="bg"> <!--  class="bgr4 textwrap container py-5 text-center"-->
+                
+
+<div class = "textwrap container py-5 wlimited">
+        <div class = "bold bgr1 cr3 m-3 article border border-dark">
+            <h1>Crasher</h1>
+        </div>
+
+        <div class = "bgr1 cr3 m-3 article border border-dark">
+            <h3>Description.</h3>
+            Python automation of the activity graph crashing problem.<br>
+
+            Includes options to control:<br>
+            <ul>
+                <li>what activities are crashable</li>
+                <li>how much each activity is crashed by</li>
+                <li>currency cost of crashing per acitivty</li>
+                <li>overall budget allowed</li>
+                <li>total number of unique activities crashable</li>
+                <li>total units of activity time crashable</li>
+            </ul>
+            <!-- <img style="max-width:70%;max-height:300px;" src="/static/projectarticleassets/crasher/actgraph.png"><br> -->
+            <br>
+            Uses brute force recursion to find optimal combination of acitivites to crash.
+        </div>
+
+<div class = "bgr1 cr3 m-3 article border border-dark">
+            <h3>Interactive</h3>
+            <a href="\projects\sp\crasher\trinket">Trinket</a>
+            
+        </div>
+        <div class = "bgr1 cr3 m-3 article border border-dark">
+            <h3>Downloads</h3>
+            <ul>
+                <li><a href="\static\projectarticleassets\crasher\downloads\crasher v4.py" download>.py file</a></li>
+                <li><a href="\static\projectarticleassets\crasher\downloads\crasher_v4_TI.tns" download>TI CAS file</a></li>
+                
+            </ul>
+        </div>
+
+        <div class = "bgr1 cr3 m-3 article border border-dark">
+            <h3>Sample Output</h3>
+            
+            <!-- code -->
+            <pre><code class="language-python">
+            
+[EST,LST] -&gt; SLACK
+a : [0, 0] -&gt; 0
+b : [0, 1] -&gt; 1
+c : [6, 6] -&gt; 0
+d : [4, 5] -&gt; 1
+e : [4, 7] -&gt; 3
+f : [13, 15] -&gt; 2
+g : [9, 10] -&gt; 1
+h : [9, 10] -&gt; 1
+i : [13, 13] -&gt; 0
+j : [16, 17] -&gt; 1
+k : [19, 19] -&gt; 0
+l : [23, 23] -&gt; 0
+
+Sorted All paths:
+(Path_lengh, path)
+24    START  | [a] |  c  | [i] | [k] |  l  |  END 
+23    START  | [b] |  d  |  g  | [i] | [k] |  l  |  END 
+23    START  | [b] |  d  | [h] |  j  |  l  |  END 
+22    START  | [a] |  c  | [f] | [k] |  l  |  END 
+21    START  | [b] |  e  |  j  |  l  |  END 
+Reminder, dummies may exist
+
+Duration:  24
+Critical Paths:
+	[ START, a, c, i, k, l, END ]
+
+Budget:  15000
+Max reducible to:  19 , at cost:  15000.0
+Combination  1
+	Crashed activities: 
+		[ a, a, b, b, h, h, i, i, k ]
+		 a-2;  b-2;  h-2;  i-2;  k-1;  
+	New critical paths: 
+		-&gt;[ START, a, c, i, k, l, END ]
+		-&gt;[ START, b, d, h, j, l, END ]
+		-&gt;[ START, a, c, f, k, l, END ]
+		-&gt;[ START, b, e, j, l, END ]
+            </code></pre>
+        </div>
+
+         
+        <div class = "bgr1 cr3 m-3 article border border-dark">
+            <h3>Code</h3>
+            
+            <!-- code -->
+            <pre><code class="language-python">
+            # change MAININPUT,crashable_set and crashables
+#Sample information from GM E2 2023 vcaa
+
+
+# ACTIVITY INFO
+#enter information of activities
+# activity_ID, duration, predecessors(seperated by commas)
+MAININPUT=&#34;&#34;&#34;
+a,6
+b,4
+c,7,a
+d,5,b
+e,10,b
+f,4,c
+g,3,d
+h,7,d
+i,6,c,g
+j,6,e,h
+k,4,f,i
+l,1,j,k
+&#34;&#34;&#34;
+
+# WHAT UNIQUE ACTIVITES ARE CRASHABLE?
+#Seperate by commas
+#may be blank
+crashable_set=&#34;a,b,f,h,i,k&#34;
+
+
+# CRASHABLE ACTIVITIES DETAILS
+# more important than crashable_set
+# what activities are crashable?
+# acitivty name, amount crashable, cost per crash
+# Seperate by commas
+# id,amt_crashable,cost_per_crash
+crashables=&#34;&#34;&#34;
+a,2,1500
+b,2,2000
+f,2,2500
+h,2,1000
+i,2,1500
+k,2,3000
+&#34;&#34;&#34;
+# experimental support for wild card * (all activities)
+# * overrides all other crashables
+# eg *,2,100 everything is crashable twice at cost 100
+
+
+
+# HOW MUCH CURRENCY CAN YOU SPEND ON CRASHING
+# if no budget, set as large number eg 9e9 or 99999999 etc
+budget=15000
+
+
+# TOTAL UNITS OF TIME CRASHABLE
+# set a limit for total amount of units of time 
+# that you are allowed to crash accross all activities
+total_unit_times_crashable=9e9
+# note, is sum of units of time crashed per activity, not time reduction of overall duration
+
+
+# TOTAL NUMBER OF UNIQUE CRASHED ACTIVITIES
+# set a limit for total number of unique acitivities that may be crashed
+total_unique_activities_crashable=9e9
+
+
+#END OF INPUT
+#Crtl+R to run (TI CAS)
+##################################
+
+
+
+
+
+inf=9e9
+
+# code starts here
+####################################
+activity_list=[]
+
+#####################
+crashable_set=crashable_set.split(&#34;,&#34;)
+
+debug=False
+###################
+
+def get_activities():
+    global MAININPUT
+    activities={}
+    # instr=input(&#34;activity: &#34;).lstrip()
+    if MAININPUT not in [&#34;&#34;,None]:
+        instr=MAININPUT
+    else:
+        instr=input(&#34;Instr: &#34;)
+
+    all_l=instr.split(&#34;\n&#34;)
+    
+    #######################################
+    cleanse(all_l)
+    print(all_l)
+
+    for a_str in all_l:
+        
+        a_l=a_str.lstrip().split(&#34;,&#34;)
+        ########################################
+        activity=a_l[0].lstrip()
+        if &#34;.&#34; not in a_l[1]:
+            dur=int(a_l[1])
+        else:
+            dur=float(a_l[1])
+
+        if len(a_l)&gt;2:
+            predecessors=[nodename.lstrip() for nodename in a_l[2:]]
+        else:
+            predecessors=[]
+        
+        activities[activity]={&#34;duration&#34;:dur,&#34;predecessors&#34;:predecessors}
+    print()
+    for act in activities:
+        activities[act][&#34;successors&#34;]=[]
+
+    for act in activities:
+        if activities[act][&#34;predecessors&#34;]:
+            for prev_act in activities[act][&#34;predecessors&#34;]:
+                activities[prev_act][&#34;successors&#34;].append(act)
+
+    global activity_list
+    activity_list=[act for act in activities.keys()]
+
+    
+    starter_acts=[]
+    ending_acts=[]
+    for act in activities:
+        # if no predecessors, add to starting acts
+        if len(activities[act][&#34;predecessors&#34;]) ==0:
+            activities[act][&#34;predecessors&#34;]=[&#34;START&#34;]
+            starter_acts.append(act)
+
+        # if no sucessors, add to ending act
+        if len(activities[act][&#34;successors&#34;]) ==0:
+            ending_acts.append(act)
+            activities[act][&#34;successors&#34;]=[&#34;END&#34;]
+    
+    nstart={&#39;duration&#39;:0,&#34;successors&#34;:starter_acts,&#34;predecessors&#34;:[]}
+    nend={&#39;duration&#39;:0,&#34;predecessors&#34;:ending_acts,&#34;successors&#34;:[]}
+    activities[&#34;START&#34;]=nstart
+    activities[&#34;END&#34;]=nend
+
+    
+
+    return activities
+
+
+
+def cleanse(l:list):
+    for i in range(len(l)):
+        if l[i].lstrip(&#34;\n &#34;)==&#34;&#34;:
+            l.pop(i)
+            cleanse(l)
+            return
+
+def pprint_act(list):
+    for i in list[0:2]:
+        print(i,&#34;  &#34;,end=&#34;&#34;)
+    if len(list)&gt;2:
+        for item in list[2:-1]:
+            print(item,&#34;,&#34;,sep=&#34;&#34;,end=&#34;&#34;)
+        print(list[-1],end=&#34;&#34;)
+    print()
+
+def first_dfs(activities,current,path,lengh,all_paths):
+    global LPATH
+    path=path.copy()
+    path.append(current)
+
+    activities[current][&#34;fw_p_len&#34;].append(lengh)
+
+    newlengh=lengh+activities[current][&#34;duration&#34;]
+    if current==&#34;END&#34;:
+        all_paths.append([path,lengh])
+        return path,lengh
+    
+    bpath=[]
+    blengh=0
+    
+    # print(current,activities[current][&#34;successors&#34;])
+
+    for successor in activities[current][&#34;successors&#34;]:
+        if successor in path:
+            raise Exception(&#34;CYclic&#34;)
+        f_path,f_lengh=first_dfs(activities,successor,path,newlengh,all_paths)
+        
+        if f_lengh&gt;blengh:
+            blengh=f_lengh
+            bpath=f_path
+    return bpath,blengh
+
+def second_dfs(activities,current,lengh):
+    bkplen=lengh-activities[current][&#34;duration&#34;]
+    activities[current][&#34;bk_p_len&#34;].append(bkplen)
+    # print(current)
+    # print(activities[current])
+    # print(activities[&#34;END&#34;])
+    if len(activities[current][&#34;bk_p_len&#34;])&gt;=len(activities[current][&#34;successors&#34;]):
+        lst=min(activities[current][&#34;bk_p_len&#34;])
+        activities[current][&#34;LST&#34;]=lst
+
+        for predecessor in activities[current][&#34;predecessors&#34;]:
+            second_dfs(activities,predecessor,lst)
+
+
+def dfs_start(activities):
+    for act in activities:
+        for item in [&#34;fw_p_len&#34;,&#34;bk_p_len&#34;]:
+            activities[act][item]=[]
+    all_paths=[]
+    bp,bl= first_dfs(activities,&#34;START&#34;,[],0,all_paths)
+
+    second_dfs(activities,&#34;END&#34;,bl)
+    
+    keylist=[act for act in activities]
+    keylist.remove(&#34;START&#34;)
+    keylist.remove(&#34;END&#34;)
+    keylist.sort()
+    keylist.insert(0,&#34;START&#34;)
+    keylist.append(&#34;END&#34;)
+    print(keylist)
+    print()
+    print(&#34;[EST,LST] â†’ SLACK&#34;)
+    for act in keylist:
+        est=max(activities[act][&#34;fw_p_len&#34;])
+        activities[act][&#34;EST&#34;]=est
+        lst=activities[act][&#34;LST&#34;]
+        slack=lst-est
+        activities[act][&#34;slack&#34;]=slack
+
+        # print(f&#34;{act} : [{est}, {lst}] -&gt; {slack} &#34;)
+        if act not in [&#34;START&#34;,&#34;END&#34;]:
+            print(act,&#34; : [&#34;,est,&#34;, &#34;,lst,&#34;] â†’ &#34;,slack,sep=&#34;&#34;)
+
+        del activities[act][&#34;bk_p_len&#34;]
+        del activities[act][&#34;fw_p_len&#34;]
+
+  
+
+
+    print(&#34;\nSorted All paths:&#34;)
+    print(&#34;(Path_lengh, path)&#34;)
+    sorted_paths=sorted(all_paths,key=lambda d: d[1],reverse=True)
+    global crashable_set
+    for ppair in sorted_paths:
+        path,lengh=ppair
+        path=path.copy()
+        for i in range(len(path)):
+            act=path[i]
+            if act in crashable_set:
+                # mark crashable
+                path[i]=&#34;[&#34;+act+&#34;]&#34;
+            else:
+                path[i]=&#34; &#34;+act+&#34; &#34;
+
+        pathstr=&#34; | &#34;.join(path)
+        print(lengh,&#34; &#34;,pathstr)
+    print(&#34;Reminder, dummies may exist\n&#34;)
+
+
+    print(&#34;Duration: &#34;,bl)
+    print(&#34;Critical Paths:&#34;)
+    for ppair in sorted_paths:
+        ppath,plengh=ppair
+        if plengh==bl:
+            print(&#34;\t&#34;,end=&#34;&#34;)
+            pprint_list(ppath)
+
+    return bp,bl,sorted_paths
+
+##################################################
+def union(l1,l2):
+    ul=[]
+    for i in l1:
+        if i in l2:
+            ul.append(i)
+    return list(set(ul))
+
+def crash_a_route(sorted_paths,crashed):
+    sorted_paths=[l.copy() for l in sorted_paths]
+    for i in range(len(sorted_paths)):
+        if crashed in sorted_paths[i][0]:
+            sorted_paths[i][1]-=1
+    return sorted_paths
+
+combinations=[]
+def path_traveled__check(crashed):
+    crashed=crashed.copy()
+    crashed.sort()
+    s=&#34;&#34;.join(crashed)
+    global combinations
+    if s in combinations:
+        return True
+    else:
+        combinations.append(s)
+        return False
+
+best_crash={&#34;p_len&#34;:inf,&#34;cost&#34;:inf}
+best_crash_list=[]
+
+def crash_it_dfs(sorted_paths,crashable_dict,crashable_list,crashed,cost):
+    # print(crashed)
+
+    curr_max_p_len=max([l[1] for l in sorted_paths])
+    # print(curr_max_p_len)
+
+    crit_paths=[]
+    for path,p_len in sorted_paths:
+        if p_len==curr_max_p_len:
+            crit_paths.append(path)
+    # print(crit_paths)
+
+    # print(set(crashable_list))
+    
+
+    ender=False
+
+    global total_unit_times_crashable
+    if len(crashed)==total_unit_times_crashable:
+        ender=True
+
+
+    if not ender:
+        # Finds what is activity potentially crashable next
+        # bad union,
+        # dont need a crashable to crash all crit paths, just crashing one crit is good engouh
+        crit_crashable=crashable_list
+        for crit_p in crit_paths:
+            # old
+            # singlecritpcrashable=union(crit_crashable,crit_p) 
+            singlecritpcrashable=union(crashable_list,crit_p)
+            if len(singlecritpcrashable)!=0:
+                crit_crashable=list(set(crit_crashable+singlecritpcrashable))
+            else:
+                ender=True
+        # print(crit_crashable)
+        # print(crit_paths,crashable_list)
+
+    # ERROR
+    # checks that unique crashed activity limit has not been reached
+    if not ender:
+        global total_unique_activities_crashable
+        unique_crashed_l=list(set(crashed))
+        if len(unique_crashed_l)==total_unique_activities_crashable:
+            # has certain reached max amount of unique crahsed activities
+            # all potential acts to be crashed must have already been crashed
+
+            temp_crit_crashable=crit_crashable.copy()
+            for nact in temp_crit_crashable:
+                if nact not in unique_crashed_l:
+                    # is a new unique, must remove all occurences
+                    while nact in crit_crashable:
+                        crit_crashable.remove(nact)
+            del temp_crit_crashable
+        
+        if len(crit_crashable)==0:
+            # if no more options
+            ender=True
+
+
+
+
+    if not ender:
+        for crashable in set(crit_crashable):
+            ender = False
+            
+            # print(crashable)
+            crashable_list_new=crashable_list.copy()
+            crashable_list_new.remove(crashable)
+            crashed_new=crashed.copy()
+            crashed_new.append(crashable)
+            if path_traveled__check(crashed_new)==False:
+                cost_new=cost+crashable_dict[crashable][&#34;cost_per&#34;]
+                # print(&#34;\t&#34;,crashed)
+                # print(crashable_list_new,crashed_new)
+                # print()
+                global budget
+                if cost_new &lt;= budget:
+                    crash_it_dfs(crash_a_route(sorted_paths,crashable),
+                                 crashable_dict,
+                                 crashable_list_new,
+                                 crashed_new,
+                                 cost_new)
+                else:
+                    ender=True
+                    break
+                
+    if ender:
+        global debug
+        if debug:
+            print(&#34;ENDER&#34;)
+            print(crashed,curr_max_p_len,cost,sep=&#34;, &#34;)
+
+            print(crashable_list,crit_paths)
+            print()
+        else:
+            global best_crash, best_crash_list
+            # {&#34;path&#34;:[],&#34;p_len&#34;:9999,&#34;cost&#34;:999999}
+            curr_d={&#34;c_paths&#34;:crit_paths,&#34;p_len&#34;:curr_max_p_len,&#34;cost&#34;:cost,&#34;crashed&#34;:crashed}
+
+            if best_crash[&#34;p_len&#34;]==curr_max_p_len:
+                if best_crash[&#34;cost&#34;]==cost:
+                    best_crash_list.append(curr_d)
+                if best_crash[&#34;cost&#34;]&gt;cost:
+                    best_crash[&#34;cost&#34;]=cost
+                    best_crash_list=[curr_d]
+                    
+            if best_crash[&#34;p_len&#34;]&gt;curr_max_p_len:
+                best_crash[&#34;p_len&#34;]=curr_max_p_len
+                best_crash[&#34;cost&#34;]=cost
+                best_crash_list=[curr_d] 
+    
+
+def crash(sorted_paths):
+    global crashables
+    # id,qty,cost per
+
+    # is a commer seperated list
+    crashable_list_csv=crashables.split(&#34;\n&#34;)
+    cleanse(crashable_list_csv)
+
+    
+    crashable_list=[]
+    crashable_dict={}
+    
+    if &#34;*&#34; not in crashables:
+        for csl in crashable_list_csv:
+            id,qty,cost_per=csl.split(&#34;,&#34;)
+            subd={}
+            subd[&#34;qty&#34;]=int(qty)
+            subd[&#34;cost_per&#34;]=float(cost_per)
+            crashable_dict[id]=subd
+            for _ in range(subd[&#34;qty&#34;]):
+                crashable_list.append(id)
+        
+        full_possible=[]
+        for id in crashable_dict:
+            for _ in range(crashable_dict[id][&#34;qty&#34;]):
+                full_possible.append(id)
+
+    else:
+        print(&#34;\n!Notice: wildcard * used, all other crashables will be ignored&#34;)
+        global activity_list
+        full_possible=[]
+        for l in crashable_list_csv:
+            if &#34;*&#34; in l:
+                id,qty,cost_per=l.split(&#34;,&#34;)
+                for act in activity_list:
+                    subd={}
+                    subd[&#34;qty&#34;]=int(qty)
+                    subd[&#34;cost_per&#34;]=float(cost_per)
+                    crashable_dict[act]=subd
+
+                    for _ in range(int(qty)):
+                        full_possible.append(act)
+                        crashable_list.append(act)
+                break
+                        
+
+    global debug
+    if debug:
+        print(&#34;crashing information&#34;)
+
+        print(crashable_list)
+
+
+        print(crashable_dict)
+    
+
+    crash_it_dfs(sorted_paths,crashable_dict,crashable_list,[],0)
+    
+
+def pprint_list(l):
+    
+    print(&#34;[&#34;, r&#34;, &#34;.join(l),&#34;]&#34;)
+
+
+def count_acts(l:list):
+    acts=sorted(list(set(l)))
+    countstr=&#34;&#34;
+    for act in acts:
+        count=l.count(act)
+        countstr+=(str(act)+&#34;-&#34;+str(count)+&#34;;  &#34;)
+    return countstr
+
+def print_enders():
+    global best_crash,budget,best_crash_list
+    print()
+    print(&#34;Budget: &#34;,budget)
+    print(&#34;Max reducible to: &#34;, best_crash[&#34;p_len&#34;], &#34;, at cost: &#34;,best_crash[&#34;cost&#34;])
+    
+    for ci,critpd in enumerate(best_crash_list):
+        print(&#34;Combination &#34;,ci+1)
+        print(&#34;\tCrashed activities: &#34;)
+        print(&#34;\t\t&#34;,end=&#34;&#34;)
+        crashed_acts=sorted(critpd[&#34;crashed&#34;])
+        pprint_list(crashed_acts)
+        print(&#34;\t\t&#34;,count_acts(crashed_acts))
+        
+        print(&#34;\tNew critical paths: &#34;)
+        for l in critpd[&#34;c_paths&#34;]:
+            print(&#34;\t\t-&gt;&#34;,end=&#34;&#34;)
+            pprint_list(l)
+########################################################
+
+
+def main(input=None):
+    if input:
+        global MAININPUT
+        MAININPUT=input
+    activities=get_activities()
+   # print(activities)
+    bp,bl,sorted_paths=dfs_start(activities)
+    crash(sorted_paths)
+
+    if not debug:
+        print_enders()
+    
+main()
+
+    
+    
+
+# https://null-tree.github.io/
+# report errors to: 3rdelme@gmail.com
+# report with input used
+
+            </code></pre>
+        </div>
+    </div>
+
+
+
+
+                    
+
+            </main>
+        </div>
+
+        <!-- border border-light -->
+        <div id = "cat" class="character unclickable-element" style="position:fixed; bottom:-30px;" draggable="false">
+
+            <img class = "characterSS runR pixelart unclickable-element" src = "/static/greysprite.png" alt = "catsprite" draggable="false">
+            <!--config-->
+
+        </div>
+
+        <footer>
+            Use A/D or arrow keys to move cat. Or touchscreen.
+        </footer>
+
+        
+    </body>
+
+
+</html>
