@@ -13,8 +13,8 @@
                 var main = document.querySelector("#bg");
                 var x=0;
                 var y =0;
-                var speed = 1.2; //unscaled pixels per frame
-                var bgspeed = 1; //scaled pixels per frame
+                var speed = .7; //unscaled pixels per frame
+                var bgspeed = .3; //scaled pixels per frame
                 var held_directions = [];
                 /*put own implementation of held dir later*/
                 var direction = ""
