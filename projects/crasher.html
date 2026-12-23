@@ -426,7 +426,7 @@ def dfs_start(activities):
     keylist.append(&#34;END&#34;)
     print(keylist)
     print()
-    print(&#34;[EST,LST] â†’ SLACK&#34;)
+    print(&#34;[EST,LST] → SLACK&#34;)
     for act in keylist:
         est=max(activities[act][&#34;fw_p_len&#34;])
         activities[act][&#34;EST&#34;]=est
@@ -436,7 +436,7 @@ def dfs_start(activities):
 
         # print(f&#34;{act} : [{est}, {lst}] -&gt; {slack} &#34;)
         if act not in [&#34;START&#34;,&#34;END&#34;]:
-            print(act,&#34; : [&#34;,est,&#34;, &#34;,lst,&#34;] â†’ &#34;,slack,sep=&#34;&#34;)
+            print(act,&#34; : [&#34;,est,&#34;, &#34;,lst,&#34;] → &#34;,slack,sep=&#34;&#34;)
 
         del activities[act][&#34;bk_p_len&#34;]
         del activities[act][&#34;fw_p_len&#34;]
@@ -728,9 +728,7 @@ main()
     
 
 # https://null-tree.github.io/
-# report errors to: 3rdelme@gmail.com
-# report with input used
-
+# project not maintained
             </code></pre>
         </div>
     </div>

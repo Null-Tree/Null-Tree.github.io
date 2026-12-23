@@ -527,5 +527,4 @@ main()
     
 
 # https://null-tree.github.io/
-# report errors to: 3rdelme@gmail.com
-# report with input used
+# project not maintained
